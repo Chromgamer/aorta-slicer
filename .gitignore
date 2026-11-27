@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Patientendaten & große Ergebnisse NICHT ins Repo
+*.nii
+*.nii.gz
+*.nrrd
+*.dcm
+*.mrb
+*.stl
+*.obj
+HeartCT_STL_Export/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.metadata.json

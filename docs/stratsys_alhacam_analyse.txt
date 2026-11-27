@@ -1,0 +1,149 @@
+﻿Connected via GetActiveObject('CATIA.Application')
+=== Verbunden mit App: 3DEXPERIENCE ===
+Offene Fenster (4):
+  Fenster 1: 'Welcome Page'
+  Fenster 2: 'Physical Product00875850'
+  Fenster 3: 'Versuch2 A.1'
+  Fenster 4: 'Modell_Stratasys/Alphacam A.1'
+
+Offene Editoren (4):
+
+--- Editor 1 ---
+  ActiveObject Name=''
+   Part Name=''
+   Bodies (0):
+   HybridBodies (0):
+   Relations (0):
+   Parameters (0)
+
+--- Editor 2 ---
+  ActiveObject Name='3D Shape00699306'
+   Part Name='3D Shape00699306'
+   Bodies (1):
+     Body 1: 'PartBody'
+   HybridBodies (0):
+   Relations (0):
+   Parameters (0)
+
+--- Editor 3 ---
+  ActiveObject Name='3D Shape00646019 A.1'
+   Part Name='3D Shape00646019 A.1'
+   Bodies (1):
+     Body 1: 'PartBody'
+       HybridShape 1: '405 Unnamed Series cropped segmentation_left ventricle of heart A.1.1'
+       HybridShape 2: 'Automatic Surface.1'
+       HybridShape 3: 'Plane.1'
+       HybridShape 4: 'Plane.2'
+       HybridShape 5: '405 Unnamed Series cropped segmentation_1_coronary artery A.1.1'
+       HybridShape 6: 'Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).1'
+       HybridShape 7: 'Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).2'
+       HybridShape 8: 'Automatic Surface.3'
+       HybridShape 9: 'Automatic Surface.4'
+       Sketch 1: 'Sketch.1'
+       Sketch 2: 'Sketch.2'
+   HybridBodies (1):
+     Geometrical Set / HybridBody: 'Design Sequence.1'
+   Relations (0):
+   Parameters (25)
+
+--- Editor 4 ---
+  ActiveObject Name='Modell_Stratasys/Alphacam A.1'
+   Part Name='Modell_Stratasys/Alphacam A.1'
+   Bodies (3):
+     Body 1: 'Bearbeitung_Modell'
+       Shape 1: 'CloseSurface.2'
+       Shape 2: 'ThickSurface.40'
+       HybridShape 1: 'STL_KI-Segmentierung'
+       HybridShape 2: 'STL_Koronaraterien(hier_nicht_benötigt)'
+       HybridShape 3: 'STL_Handsegmentierung_Aortenwurzel'
+       HybridShape 4: 'Neuvernetzung_KI-Segmentierung'
+       HybridShape 5: 'Plane.1'
+       HybridShape 6: 'Schnittebene1'
+       HybridShape 7: 'Schnitt1'
+       HybridShape 8: 'CloseSurface.2'
+       HybridShape 9: 'Neuvernetzung_Handsegmentierung_Aortenwurzel'
+       HybridShape 10: 'Markanter_Punkt_Aortengeometrie1'
+       HybridShape 11: 'Markanter_Punkt_Aortengeometrie2'
+       HybridShape 12: 'Markanter_Punkt_Aortengeometrie3'
+       HybridShape 13: 'Markanter_Punkt_Aortengeometrie4'
+       HybridShape 14: 'Markanter_Punkt_Aortengeometrie5'
+       HybridShape 15: 'Markanter_Punkt_Aortengeometrie6'
+       HybridShape 16: 'Markanter_Punkt_Aortengeometrie7'
+       HybridShape 17: 'ThickSurface.40'
+       Sketch 1: 'Schnittebene1'
+       Sketch 2: 'Sketch.2'
+       Sketch 3: 'Sketch.3'
+       Sketch 4: 'Sketch.4'
+       Sketch 5: 'Sketch.6'
+       Sketch 6: 'Sketch.7'
+       Sketch 7: 'Sketch.10'
+       Sketch 8: 'Sketch.11'
+       Sketch 9: 'Sketch.20'
+       Sketch 10: 'Sketch.12'
+       Sketch 11: 'Sketch.14'
+       Sketch 12: 'Sketch.15'
+       Sketch 13: 'Sketch.16'
+       Sketch 14: 'Sketch.17'
+       Sketch 15: 'Sketch.18'
+       Sketch 16: 'Sketch.19'
+       Sketch 17: 'Sketch.21'
+       Sketch 18: 'Sketch.23'
+       Sketch 19: 'Sketch.24'
+       Sketch 20: 'Sketch.25'
+       Sketch 21: 'Sketch.27'
+     Body 2: 'Verkalkungen_Bereich_Aortenwurzel'
+       Shape 1: 'CloseSurface.3'
+       Shape 2: 'CloseSurface.4'
+       Shape 3: 'CloseSurface.5'
+       Shape 4: 'CloseSurface.6'
+       Shape 5: 'CloseSurface.7'
+       Shape 6: 'CloseSurface.8'
+       Shape 7: 'CloseSurface.9'
+       Shape 8: 'CloseSurface.10'
+       HybridShape 1: 'Segmentation_Segment_1 A.1.1'
+       HybridShape 2: 'Disassemble (Segmentation_Segment_1 A.1.1).2'
+       HybridShape 3: 'Disassemble (Segmentation_Segment_1 A.1.1).3'
+       HybridShape 4: 'Disassemble (Segmentation_Segment_1 A.1.1).4'
+       HybridShape 5: 'Disassemble (Segmentation_Segment_1 A.1.1).5'
+       HybridShape 6: 'Disassemble (Segmentation_Segment_1 A.1.1).6'
+       HybridShape 7: 'Disassemble (Segmentation_Segment_1 A.1.1).7'
+       HybridShape 8: 'Disassemble (Segmentation_Segment_1 A.1.1).8'
+       HybridShape 9: 'Disassemble (Segmentation_Segment_1 A.1.1).9'
+       HybridShape 10: 'Disassemble (Segmentation_Segment_1 A.1.1).10'
+       HybridShape 11: 'Automatic Surface.3'
+       HybridShape 12: 'Automatic Surface.4'
+       HybridShape 13: 'Automatic Surface.5'
+       HybridShape 14: 'Automatic Surface.6'
+       HybridShape 15: 'Automatic Surface.7'
+       HybridShape 16: 'Automatic Surface.8'
+       HybridShape 17: 'Automatic Surface.9'
+       HybridShape 18: 'Automatic Surface.10'
+       HybridShape 19: 'CloseSurface.3'
+       HybridShape 20: 'CloseSurface.4'
+       HybridShape 21: 'CloseSurface.5'
+       HybridShape 22: 'CloseSurface.6'
+       HybridShape 23: 'CloseSurface.7'
+       HybridShape 24: 'CloseSurface.8'
+       HybridShape 25: 'CloseSurface.9'
+       HybridShape 26: 'CloseSurface.10'
+     Body 3: 'restliche_Verkalkungen'
+       Shape 1: 'nicht_relevant'
+       Shape 2: 'CloseSurface.20'
+       Shape 3: 'CloseSurface.21'
+       Shape 4: 'CloseSurface.22'
+       HybridShape 1: 'nicht_relevant'
+       HybridShape 2: 'Automatic Surface.11'
+       HybridShape 3: 'Segmentation_Segment_1 A.1.2'
+       HybridShape 4: 'Disassemble (Segmentation_Segment_1 A.1.2).9'
+       HybridShape 5: 'Disassemble (Segmentation_Segment_1 A.1.2).10'
+       HybridShape 6: 'Disassemble (Segmentation_Segment_1 A.1.2).11'
+       HybridShape 7: 'Disassemble (Segmentation_Segment_1 A.1.2).12'
+       HybridShape 8: 'Automatic Surface.14'
+       HybridShape 9: 'Automatic Surface.15'
+       HybridShape 10: 'Automatic Surface.16'
+       HybridShape 11: 'CloseSurface.20'
+       HybridShape 12: 'CloseSurface.21'
+       HybridShape 13: 'CloseSurface.22'
+   HybridBodies (0):
+   Relations (0):
+   Parameters (565)

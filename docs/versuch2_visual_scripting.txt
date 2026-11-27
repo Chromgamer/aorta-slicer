@@ -1,0 +1,177 @@
+Screenshot gespeichert: C:\Users\user\.gemini\antigravity\scratch\SlicerHeartCTSegmenter\versuch2_screen.png (7680x2160)
+Viewer-Bild gespeichert: C:\Users\user\.gemini\antigravity\scratch\SlicerHeartCTSegmenter\versuch2_viewer.jpg
+=== Detail-Analyse von Part '3D Shape00646019 A.1' ===
+
+[Body 1: 'PartBody']
+  HybridShape 1: '405 Unnamed Series cropped segmentation_left ventricle of heart A.1.1' (Typ: CldGeom)
+  HybridShape 2: 'Automatic Surface.1' (Typ: HybridShape)
+  HybridShape 3: 'Plane.1' (Typ: HybridShapePlane3Points)
+  HybridShape 4: 'Plane.2' (Typ: HybridShapePlane3Points)
+  HybridShape 5: '405 Unnamed Series cropped segmentation_1_coronary artery A.1.1' (Typ: CldGeom)
+  HybridShape 6: 'Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).1' (Typ: CldGeom)
+  HybridShape 7: 'Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).2' (Typ: CldGeom)
+  HybridShape 8: 'Automatic Surface.3' (Typ: HybridShape)
+  HybridShape 9: 'Automatic Surface.4' (Typ: HybridShape)
+  Sketch 1: 'Sketch.1'
+    GeometricElements (9):
+      Elem 1: 'AbsoluteAxis' (Typ: Axis2D)
+      Elem 2: 'Point.5' (Typ: Point2D)
+      Elem 3: 'Line.5' (Typ: Line2D)
+      Elem 4: 'Line.6' (Typ: Line2D)
+      Elem 5: 'Line.7' (Typ: Line2D)
+      Elem 6: 'Line.8' (Typ: Line2D)
+      Elem 7: 'Point.6' (Typ: Point2D)
+      Elem 8: 'Point.7' (Typ: Point2D)
+      Elem 9: 'Point.8' (Typ: Point2D)
+    Constraints (4):
+      Constraint 1: 'Parallelism.5' (Type=8, Value=?)
+      Constraint 2: 'Parallelism.6' (Type=8, Value=?)
+      Constraint 3: 'Parallelism.7' (Type=8, Value=?)
+      Constraint 4: 'Parallelism.8' (Type=8, Value=?)
+  Sketch 2: 'Sketch.2'
+    GeometricElements (9):
+      Elem 1: 'AbsoluteAxis' (Typ: Axis2D)
+      Elem 2: 'Point.1' (Typ: Point2D)
+      Elem 3: 'Line.1' (Typ: Line2D)
+      Elem 4: 'Line.2' (Typ: Line2D)
+      Elem 5: 'Line.3' (Typ: Line2D)
+      Elem 6: 'Line.4' (Typ: Line2D)
+      Elem 7: 'Point.2' (Typ: Point2D)
+      Elem 8: 'Point.3' (Typ: Point2D)
+      Elem 9: 'Point.4' (Typ: Point2D)
+    Constraints (4):
+      Constraint 1: 'Parallelism.1' (Type=8, Value=?)
+      Constraint 2: 'Parallelism.2' (Type=8, Value=?)
+      Constraint 3: 'Parallelism.3' (Type=8, Value=?)
+      Constraint 4: 'Parallelism.4' (Type=8, Value=?)
+
+[HybridBody 1: 'Design Sequence.1' (Typ: HybridBody)]
+  HybridShapes (0):
+  GeometricElements (0):
+  Bodies (0):
+  HybridBodies (0):
+  HybridSketches (0):
+
+[OrderedGeometricalSets (0)]
+
+[part.GetItem('KnowledgeObjects') -> Typ: KnowledgeObjects]
+
+[part.GetItem('CATPartServices') -> Typ: PartServices]
+
+[Parameters.SubList('Design Sequence.1', True) (0)]
+
+[Selection.Search('Name=*,all') -> 53 Treffer]
+  Treffer 1: Item.Type='VPMRootOccurrence', Value.Name='prd-R1132101084684-00875843A1', Value.Typ='VPMRootOccurrence'
+  Treffer 2: Item.Type='Part', Value.Name='3D Shape00646019 A.1', Value.Typ='Part'
+  Treffer 3: Item.Type='AnyObject', Value.Name='xy plane', Value.Typ='AnyObject'
+  Treffer 4: Item.Type='AnyObject', Value.Name='yz plane', Value.Typ='AnyObject'
+  Treffer 5: Item.Type='AnyObject', Value.Name='zx plane', Value.Typ='AnyObject'
+  Treffer 6: Item.Type='Body', Value.Name='PartBody', Value.Typ='Body'
+  Treffer 7: Item.Type='CldGeom', Value.Name='405 Unnamed Series cropped segmentation_left ventricle of heart A.1.1', Value.Typ='CldGeom'
+  Treffer 8: Item.Type='HybridShape', Value.Name='Automatic Surface.1', Value.Typ='HybridShape'
+  Treffer 9: Item.Type='HybridShapePlane3Points', Value.Name='Plane.1', Value.Typ='HybridShapePlane3Points'
+  Treffer 10: Item.Type='Sketch', Value.Name='Sketch.1', Value.Typ='Sketch'
+  Treffer 11: Item.Type='Axis2D', Value.Name='AbsoluteAxis', Value.Typ='Axis2D'
+  Treffer 12: Item.Type='Point2D', Value.Name='Origin', Value.Typ='Point2D'
+  Treffer 13: Item.Type='Line2D', Value.Name='HDirection', Value.Typ='Line2D'
+  Treffer 14: Item.Type='Line2D', Value.Name='VDirection', Value.Typ='Line2D'
+  Treffer 15: Item.Type='Point2D', Value.Name='Point.5', Value.Typ='Point2D'
+  Treffer 16: Item.Type='Line2D', Value.Name='Line.5', Value.Typ='Line2D'
+  Treffer 17: Item.Type='Line2D', Value.Name='Line.6', Value.Typ='Line2D'
+  Treffer 18: Item.Type='Line2D', Value.Name='Line.7', Value.Typ='Line2D'
+  Treffer 19: Item.Type='Line2D', Value.Name='Line.8', Value.Typ='Line2D'
+  Treffer 20: Item.Type='Point2D', Value.Name='Point.6', Value.Typ='Point2D'
+  Treffer 21: Item.Type='Point2D', Value.Name='Point.7', Value.Typ='Point2D'
+  Treffer 22: Item.Type='Point2D', Value.Name='Point.8', Value.Typ='Point2D'
+  Treffer 23: Item.Type='Constraint', Value.Name='Parallelism.5', Value.Typ='Constraint'
+  Treffer 24: Item.Type='Constraint', Value.Name='Parallelism.6', Value.Typ='Constraint'
+  Treffer 25: Item.Type='Constraint', Value.Name='Parallelism.7', Value.Typ='Constraint'
+  Treffer 26: Item.Type='Constraint', Value.Name='Parallelism.8', Value.Typ='Constraint'
+  Treffer 27: Item.Type='HybridShapePlane3Points', Value.Name='Plane.2', Value.Typ='HybridShapePlane3Points'
+  Treffer 28: Item.Type='Sketch', Value.Name='Sketch.2', Value.Typ='Sketch'
+  Treffer 29: Item.Type='Axis2D', Value.Name='AbsoluteAxis', Value.Typ='Axis2D'
+  Treffer 30: Item.Type='Point2D', Value.Name='Origin', Value.Typ='Point2D'
+  Treffer 31: Item.Type='Line2D', Value.Name='HDirection', Value.Typ='Line2D'
+  Treffer 32: Item.Type='Line2D', Value.Name='VDirection', Value.Typ='Line2D'
+  Treffer 33: Item.Type='Point2D', Value.Name='Point.1', Value.Typ='Point2D'
+  Treffer 34: Item.Type='Line2D', Value.Name='Line.1', Value.Typ='Line2D'
+  Treffer 35: Item.Type='Line2D', Value.Name='Line.2', Value.Typ='Line2D'
+  Treffer 36: Item.Type='Line2D', Value.Name='Line.3', Value.Typ='Line2D'
+  Treffer 37: Item.Type='Line2D', Value.Name='Line.4', Value.Typ='Line2D'
+  Treffer 38: Item.Type='Point2D', Value.Name='Point.2', Value.Typ='Point2D'
+  Treffer 39: Item.Type='Point2D', Value.Name='Point.3', Value.Typ='Point2D'
+  Treffer 40: Item.Type='Point2D', Value.Name='Point.4', Value.Typ='Point2D'
+  Treffer 41: Item.Type='Constraint', Value.Name='Parallelism.1', Value.Typ='Constraint'
+  Treffer 42: Item.Type='Constraint', Value.Name='Parallelism.2', Value.Typ='Constraint'
+  Treffer 43: Item.Type='Constraint', Value.Name='Parallelism.3', Value.Typ='Constraint'
+  Treffer 44: Item.Type='Constraint', Value.Name='Parallelism.4', Value.Typ='Constraint'
+  Treffer 45: Item.Type='CldGeom', Value.Name='405 Unnamed Series cropped segmentation_1_coronary artery A.1.1', Value.Typ='CldGeom'
+  Treffer 46: Item.Type='CldGeom', Value.Name='Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).1', Value.Typ='CldGeom'
+  Treffer 47: Item.Type='CldGeom', Value.Name='Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).2', Value.Typ='CldGeom'
+  Treffer 48: Item.Type='HybridShape', Value.Name='Automatic Surface.3', Value.Typ='HybridShape'
+  Treffer 49: Item.Type='HybridShape', Value.Name='Automatic Surface.4', Value.Typ='HybridShape'
+  Treffer 50: Item.Type='HybridBody', Value.Name='Design Sequence.1', Value.Typ='HybridBody'
+  Treffer 51: Item.Type='HybridBody', Value.Name='Design Sequence.1', Value.Typ='HybridBody'
+  Treffer 52: Item.Type='HybridBody', Value.Name='Publish.1', Value.Typ='HybridBody'
+  Treffer 53: Item.Type='HybridShape', Value.Name='Split_4_1', Value.Typ='HybridShape'
+
+[Selection.Search('Name=*Design*,all') -> 1 Treffer]
+  Treffer 1: Item.Type='HybridBody', Value.Name='Design Sequence.1', Value.Typ='HybridBody'
+
+[Selection.Search('Name=*Script*,all') -> 0 Treffer]
+
+[Selection.Search('Knowledgeware.*,all') -> 53 Treffer]
+  Treffer 1: Item.Type='VPMRootOccurrence', Value.Name='prd-R1132101084684-00875843A1', Value.Typ='VPMRootOccurrence'
+  Treffer 2: Item.Type='Part', Value.Name='3D Shape00646019 A.1', Value.Typ='Part'
+  Treffer 3: Item.Type='AnyObject', Value.Name='xy plane', Value.Typ='AnyObject'
+  Treffer 4: Item.Type='AnyObject', Value.Name='yz plane', Value.Typ='AnyObject'
+  Treffer 5: Item.Type='AnyObject', Value.Name='zx plane', Value.Typ='AnyObject'
+  Treffer 6: Item.Type='Body', Value.Name='PartBody', Value.Typ='Body'
+  Treffer 7: Item.Type='CldGeom', Value.Name='405 Unnamed Series cropped segmentation_left ventricle of heart A.1.1', Value.Typ='CldGeom'
+  Treffer 8: Item.Type='HybridShape', Value.Name='Automatic Surface.1', Value.Typ='HybridShape'
+  Treffer 9: Item.Type='HybridShapePlane3Points', Value.Name='Plane.1', Value.Typ='HybridShapePlane3Points'
+  Treffer 10: Item.Type='Sketch', Value.Name='Sketch.1', Value.Typ='Sketch'
+  Treffer 11: Item.Type='Axis2D', Value.Name='AbsoluteAxis', Value.Typ='Axis2D'
+  Treffer 12: Item.Type='Point2D', Value.Name='Origin', Value.Typ='Point2D'
+  Treffer 13: Item.Type='Line2D', Value.Name='HDirection', Value.Typ='Line2D'
+  Treffer 14: Item.Type='Line2D', Value.Name='VDirection', Value.Typ='Line2D'
+  Treffer 15: Item.Type='Point2D', Value.Name='Point.5', Value.Typ='Point2D'
+  Treffer 16: Item.Type='Line2D', Value.Name='Line.5', Value.Typ='Line2D'
+  Treffer 17: Item.Type='Line2D', Value.Name='Line.6', Value.Typ='Line2D'
+  Treffer 18: Item.Type='Line2D', Value.Name='Line.7', Value.Typ='Line2D'
+  Treffer 19: Item.Type='Line2D', Value.Name='Line.8', Value.Typ='Line2D'
+  Treffer 20: Item.Type='Point2D', Value.Name='Point.6', Value.Typ='Point2D'
+  Treffer 21: Item.Type='Point2D', Value.Name='Point.7', Value.Typ='Point2D'
+  Treffer 22: Item.Type='Point2D', Value.Name='Point.8', Value.Typ='Point2D'
+  Treffer 23: Item.Type='Constraint', Value.Name='Parallelism.5', Value.Typ='Constraint'
+  Treffer 24: Item.Type='Constraint', Value.Name='Parallelism.6', Value.Typ='Constraint'
+  Treffer 25: Item.Type='Constraint', Value.Name='Parallelism.7', Value.Typ='Constraint'
+  Treffer 26: Item.Type='Constraint', Value.Name='Parallelism.8', Value.Typ='Constraint'
+  Treffer 27: Item.Type='HybridShapePlane3Points', Value.Name='Plane.2', Value.Typ='HybridShapePlane3Points'
+  Treffer 28: Item.Type='Sketch', Value.Name='Sketch.2', Value.Typ='Sketch'
+  Treffer 29: Item.Type='Axis2D', Value.Name='AbsoluteAxis', Value.Typ='Axis2D'
+  Treffer 30: Item.Type='Point2D', Value.Name='Origin', Value.Typ='Point2D'
+  Treffer 31: Item.Type='Line2D', Value.Name='HDirection', Value.Typ='Line2D'
+  Treffer 32: Item.Type='Line2D', Value.Name='VDirection', Value.Typ='Line2D'
+  Treffer 33: Item.Type='Point2D', Value.Name='Point.1', Value.Typ='Point2D'
+  Treffer 34: Item.Type='Line2D', Value.Name='Line.1', Value.Typ='Line2D'
+  Treffer 35: Item.Type='Line2D', Value.Name='Line.2', Value.Typ='Line2D'
+  Treffer 36: Item.Type='Line2D', Value.Name='Line.3', Value.Typ='Line2D'
+  Treffer 37: Item.Type='Line2D', Value.Name='Line.4', Value.Typ='Line2D'
+  Treffer 38: Item.Type='Point2D', Value.Name='Point.2', Value.Typ='Point2D'
+  Treffer 39: Item.Type='Point2D', Value.Name='Point.3', Value.Typ='Point2D'
+  Treffer 40: Item.Type='Point2D', Value.Name='Point.4', Value.Typ='Point2D'
+  Treffer 41: Item.Type='Constraint', Value.Name='Parallelism.1', Value.Typ='Constraint'
+  Treffer 42: Item.Type='Constraint', Value.Name='Parallelism.2', Value.Typ='Constraint'
+  Treffer 43: Item.Type='Constraint', Value.Name='Parallelism.3', Value.Typ='Constraint'
+  Treffer 44: Item.Type='Constraint', Value.Name='Parallelism.4', Value.Typ='Constraint'
+  Treffer 45: Item.Type='CldGeom', Value.Name='405 Unnamed Series cropped segmentation_1_coronary artery A.1.1', Value.Typ='CldGeom'
+  Treffer 46: Item.Type='CldGeom', Value.Name='Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).1', Value.Typ='CldGeom'
+  Treffer 47: Item.Type='CldGeom', Value.Name='Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).2', Value.Typ='CldGeom'
+  Treffer 48: Item.Type='HybridShape', Value.Name='Automatic Surface.3', Value.Typ='HybridShape'
+  Treffer 49: Item.Type='HybridShape', Value.Name='Automatic Surface.4', Value.Typ='HybridShape'
+  Treffer 50: Item.Type='HybridBody', Value.Name='Design Sequence.1', Value.Typ='HybridBody'
+  Treffer 51: Item.Type='HybridBody', Value.Name='Design Sequence.1', Value.Typ='HybridBody'
+  Treffer 52: Item.Type='HybridBody', Value.Name='Publish.1', Value.Typ='HybridBody'
+  Treffer 53: Item.Type='HybridShape', Value.Name='Split_4_1', Value.Typ='HybridShape'
+Search 'GenerativeShapeDesign.*,all' Info: (-2147352567, 'Ausnahmefehler aufgetreten.', (0, 'CATIASelection', 'The method Search failed', None, 0, -2147467259), None)

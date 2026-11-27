@@ -1,0 +1,768 @@
+﻿=== Gefunden in Editor 4: 'Modell_Stratasys/Alphacam A.1' ===
+
+--- OrderedGeometricalSets ---
+Count: 0
+
+--- Bodies Detail (inkl. Sub-Bodies/OGS/Shapes) ---
+Body 1: 'Bearbeitung_Modell'
+  Shapes (2):
+    Shape 1: 'CloseSurface.2'
+    Shape 2: 'ThickSurface.40'
+  OrderedGeometricalSets (6):
+     OGS: 'verschiedene_Schnittebenen_und_aufdicken'
+       HybridShape 1: 'Plane.3'
+       HybridShape 2: 'Plane.2'
+       HybridShape 3: 'Fill.2'
+       HybridShape 4: 'Split.2'
+       HybridShape 5: 'ThickSurface.2'
+       HybridShape 6: 'Offset.3'
+       HybridShape 7: 'Offset.4'
+       HybridShape 8: 'Split.4'
+       HybridShape 9: 'Offset.16'
+       HybridShape 10: 'Split.6'
+       HybridShape 11: 'Offset.9'
+       HybridShape 12: 'Split.7'
+       HybridShape 13: 'ThickSurface.6'
+       HybridShape 14: 'Offset.11'
+       HybridShape 15: 'Extract.2'
+       HybridShape 16: 'ThickSurface.9'
+       HybridShape 17: 'Fill.3'
+       HybridShape 18: 'ThickSurface.10'
+       HybridShape 19: 'Fill.4'
+       HybridShape 20: 'Plane.4'
+       HybridShape 21: 'Extrapol.1'
+       HybridShape 22: 'Line.1'
+       HybridShape 23: 'Line.2'
+       HybridShape 24: 'Line.4'
+       HybridShape 25: 'Line.5'
+       HybridShape 26: 'Line.6'
+       HybridShape 27: 'Line.7'
+       HybridShape 28: 'Split.9'
+       HybridShape 29: 'Split.11'
+       HybridShape 30: 'Fill.5'
+       HybridShape 31: 'Extract.5'
+       HybridShape 32: 'Offset.14'
+       HybridShape 33: 'Fill.6'
+       HybridShape 34: 'Join.2'
+       HybridShape 35: 'Fill.7'
+       HybridShape 36: 'Fill.8'
+       HybridShape 37: 'Join.3'
+       HybridShape 38: 'Plane.12'
+       HybridShape 39: 'Fill.32'
+       HybridShape 40: 'Split.45'
+     OGS: 'veraltete_Klappenerstellung'
+       HybridShape 1: 'Extract.6'
+       HybridShape 2: 'Line.8'
+       HybridShape 3: 'Line.9'
+       HybridShape 4: 'Line.10'
+       HybridShape 5: 'Plane.5'
+       HybridShape 6: 'Plane.6'
+       HybridShape 7: 'Plane.7'
+       HybridShape 8: 'Spline.2'
+       HybridShape 9: 'Plane.8'
+       HybridShape 10: 'Line.14'
+       HybridShape 11: 'Line.15'
+       HybridShape 12: 'Line.16'
+       HybridShape 13: 'Fill.13'
+       HybridShape 14: 'Fill.14'
+       HybridShape 15: 'Split.17'
+       HybridShape 16: 'Spline.3'
+       HybridShape 17: 'Spline.4'
+       HybridShape 18: 'Split.19'
+       HybridShape 19: 'Fill.17'
+       HybridShape 20: 'Fill.18'
+     OGS: 'veraltete_Klappenerstellung'
+       HybridShape 1: 'Spline.5'
+       HybridShape 2: 'Spline.6'
+       HybridShape 3: 'Split.21'
+       HybridShape 4: 'Split.22'
+       HybridShape 5: 'Fill.19'
+       HybridShape 6: 'Fill.20'
+       HybridShape 7: 'Join.5'
+       HybridShape 8: 'Extrapol.3'
+       HybridShape 9: 'ThickSurface.15'
+       HybridShape 10: 'Join.6'
+       HybridShape 11: 'Extrapol.4'
+       HybridShape 12: 'ThickSurface.16'
+       HybridShape 13: 'Spline.7'
+       HybridShape 14: 'Fill.23'
+       HybridShape 15: 'Fill.21'
+       HybridShape 16: 'Fill.22'
+       HybridShape 17: 'Join.7'
+       HybridShape 18: 'Extrapol.5'
+       HybridShape 19: 'ThickSurface.17'
+       HybridShape 20: 'Extract.10'
+       HybridShape 21: 'Extract.11'
+       HybridShape 22: 'Extract.13'
+       HybridShape 23: 'Extract.12'
+       HybridShape 24: 'Extract.17'
+       HybridShape 25: 'Extract.18'
+       HybridShape 26: 'Extract.19'
+       HybridShape 27: 'Join.9'
+     OGS: 'Nachmodellierung_linkes_Ventrikel'
+       HybridShape 1: 'Join.10'
+       HybridShape 2: 'Offset.17'
+       HybridShape 3: 'Split.25'
+       HybridShape 4: 'Offset.23'
+       HybridShape 5: 'Spline.8'
+       HybridShape 6: 'Spline.9'
+       HybridShape 7: 'Spline.10'
+       HybridShape 8: 'Spline.11'
+       HybridShape 9: 'Spline.12'
+       HybridShape 10: 'Spline.13'
+       HybridShape 11: 'Spline.14'
+       HybridShape 12: 'Split.40'
+       HybridShape 13: 'Split.41'
+       HybridShape 14: 'Fill.25'
+       HybridShape 15: 'Fill.26'
+       HybridShape 16: 'Fill.27'
+       HybridShape 17: 'Fill.28'
+       HybridShape 18: 'Fill.29'
+       HybridShape 19: 'Fill.30'
+       HybridShape 20: 'Split.42'
+       HybridShape 21: 'Split.43'
+       HybridShape 22: 'Fill.31'
+       HybridShape 23: 'ThickSurface.34'
+       HybridShape 24: 'Join.13'
+       HybridShape 25: 'ThickSurface.35'
+       HybridShape 26: 'ThickSurface.36'
+     OGS: 'Rekonstruktion_der_Klappen'
+       HybridShape 1: 'Plane.14'
+       HybridShape 2: 'Plane.15'
+       HybridShape 3: 'Plane.16'
+       HybridShape 4: 'Plane.17'
+       HybridShape 5: 'Line.17'
+       HybridShape 6: 'Line.18'
+       HybridShape 7: 'Line.19'
+       HybridShape 8: 'Spline.15'
+       HybridShape 9: 'Spline.16'
+       HybridShape 10: 'Split.46'
+       HybridShape 11: 'Spline.17'
+       HybridShape 12: 'Surface.1'
+       HybridShape 13: 'Offset.25'
+       HybridShape 14: 'Line.21'
+       HybridShape 15: 'Line.22'
+       HybridShape 16: 'Spline.21'
+       HybridShape 17: 'Line.23'
+       HybridShape 18: 'Line.24'
+       HybridShape 19: 'Spline.22'
+       HybridShape 20: 'Line.25'
+       HybridShape 21: 'Line.26'
+       HybridShape 22: 'Spline.23'
+       HybridShape 23: 'Split.47'
+       HybridShape 24: 'Split.49'
+       HybridShape 25: 'Split.51'
+       HybridShape 26: 'Line.27'
+       HybridShape 27: 'Line.28'
+       HybridShape 28: 'Line.29'
+       HybridShape 29: 'Line.30'
+       HybridShape 30: 'Line.31'
+       HybridShape 31: 'Line.32'
+       HybridShape 32: 'Hilfsfläche'
+       HybridShape 33: 'Hilfsfläche'
+       HybridShape 34: 'Hilfsfläche'
+       HybridShape 35: 'Hilfsfläche'
+       HybridShape 36: 'Hilfsfläche'
+       HybridShape 37: 'Hilfsfläche'
+       HybridShape 38: 'Klappenfläche'
+       HybridShape 39: 'Klappenfläche'
+       HybridShape 40: 'Klappenfläche'
+       HybridShape 41: 'Klappenfläche'
+       HybridShape 42: 'Klappenfläche'
+       HybridShape 43: 'Klappenfläche'
+     OGS: 'Wandstärke_der_Klappen'
+       HybridShape 1: 'Join.14'
+       HybridShape 2: 'Extrapol.6'
+       HybridShape 3: 'ThickSurface.41'
+       HybridShape 4: 'Join.15'
+       HybridShape 5: 'Extrapol.7'
+       HybridShape 6: 'ThickSurface.42'
+       HybridShape 7: 'Extrapol.9'
+       HybridShape 8: 'Extrapol.10'
+       HybridShape 9: 'ThickSurface.43'
+       HybridShape 10: 'ThickSurface.44'
+Body 2: 'Verkalkungen_Bereich_Aortenwurzel'
+  Shapes (8):
+    Shape 1: 'CloseSurface.3'
+    Shape 2: 'CloseSurface.4'
+    Shape 3: 'CloseSurface.5'
+    Shape 4: 'CloseSurface.6'
+    Shape 5: 'CloseSurface.7'
+    Shape 6: 'CloseSurface.8'
+    Shape 7: 'CloseSurface.9'
+    Shape 8: 'CloseSurface.10'
+  OrderedGeometricalSets (0):
+Body 3: 'restliche_Verkalkungen'
+  Shapes (4):
+    Shape 1: 'nicht_relevant'
+    Shape 2: 'CloseSurface.20'
+    Shape 3: 'CloseSurface.21'
+    Shape 4: 'CloseSurface.22'
+  OrderedGeometricalSets (0):
+
+--- Alle Parameters (565) ---
+P1: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Neuvernetzung_KI-Segmentierung\Activity = true
+P2: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Plane.1\Activity = true
+P3: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Activity = true
+P4: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\AbsoluteAxis\Activity = true
+P5: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.1\Activity = true
+P6: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.1\Mode = CstAttr_Mode_Constrained
+P7: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.2\Activity = true
+P8: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.2\Mode = CstAttr_Mode_Constrained
+P9: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.3\Activity = true
+P10: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.3\Mode = CstAttr_Mode_Constrained
+P11: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.4\Activity = true
+P12: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Parallelism.4\Mode = CstAttr_Mode_Constrained
+P13: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnittebene1\Activity = true
+P14: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Schnitt1\Activity = true
+P15: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Plane.3\Activity = true
+P16: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Plane.2\Activity = true
+P17: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Activity = true
+P18: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\AbsoluteAxis\Activity = true
+P19: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.1\Activity = true
+P20: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.1\Mode = CstAttr_Mode_Constrained
+P21: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.2\Activity = true
+P22: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.2\Mode = CstAttr_Mode_Constrained
+P23: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.3\Activity = true
+P24: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.3\Mode = CstAttr_Mode_Constrained
+P25: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.4\Activity = true
+P26: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.2\Parallelism.4\Mode = CstAttr_Mode_Constrained
+P27: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.2\Activity = true
+P28: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Split.2\Activity = true
+P29: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.2\First Offset = 1mm
+P30: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.2\Second Offset = 1mm
+P31: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.2\LateralTangencyObjectiveValue = 0,5deg
+P32: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.2\LateralMaxDeviationValue = 0,1mm
+P33: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.2\Activity = true
+P34: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.3\Offset = 26mm
+P35: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.3\Activity = true
+P36: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.4\Offset = 4mm
+P37: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.4\Activity = true
+P38: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Split.4\Activity = true
+P39: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.16\Offset = 0,9mm
+P40: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.16\Activity = true
+P41: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Split.6\Activity = true
+P42: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.9\Offset = 20mm
+P43: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.9\Activity = true
+P44: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Split.7\Activity = true
+P45: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.6\First Offset = 1,1mm
+P46: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.6\Second Offset = 0,9mm
+P47: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.6\LateralTangencyObjectiveValue = 0,5deg
+P48: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.6\LateralMaxDeviationValue = 0,1mm
+P49: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.6\Activity = true
+P50: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.11\Offset = 1mm
+P51: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.11\Activity = true
+P52: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Extract.2\Activity = true
+P53: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.9\First Offset = 0,9mm
+P54: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.9\Second Offset = 0mm
+P55: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.9\LateralTangencyObjectiveValue = 0,5deg
+P56: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.9\LateralMaxDeviationValue = 0,1mm
+P57: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.9\Activity = true
+P58: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.3\Activity = true
+P59: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.10\First Offset = 0,2mm
+P60: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.10\Second Offset = 0mm
+P61: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.10\LateralTangencyObjectiveValue = 0,5deg
+P62: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.10\LateralMaxDeviationValue = 0,1mm
+P63: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\ThickSurface.10\Activity = true
+P64: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.3\Activity = true
+P65: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.3\AbsoluteAxis\Activity = true
+P66: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.3\Intersection.1\Activity = true
+P67: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.4\Activity = true
+P68: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.4\AbsoluteAxis\Activity = true
+P69: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.4\Intersection.1\Activity = true
+P70: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.4\Activity = true
+P71: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Plane.4\Offset = 0mm
+P72: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Plane.4\Activity = true
+P73: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Extrapol.1\Length.1 = 1mm
+P74: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Extrapol.1\Activity = true
+P75: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.6\Activity = true
+P76: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.6\AbsoluteAxis\Activity = true
+P77: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.6\Projection.1\Activity = true
+P78: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.1\Start = 0mm
+P79: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.1\End = 0mm
+P80: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.1\Activity = true
+P81: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.2\Start = 0mm
+P82: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.2\End = 0mm
+P83: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.2\Activity = true
+P84: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.4\Start = 0mm
+P85: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.4\End = 0mm
+P86: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.4\Activity = true
+P87: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.5\Start = 0mm
+P88: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.5\End = 0mm
+P89: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.5\Activity = true
+P90: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.6\Start = 0mm
+P91: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.6\End = 0mm
+P92: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.6\Activity = true
+P93: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.7\Start = 0mm
+P94: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.7\End = 0mm
+P95: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Line.7\Activity = true
+P96: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Split.9\Activity = true
+P97: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Split.11\Activity = true
+P98: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.5\Activity = true
+P99: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Extract.5\Activity = true
+P100: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.14\Offset = 1mm
+P101: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.14\Deviation = 0,49mm
+P102: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Offset.14\Activity = true
+P103: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.6\Activity = true
+P104: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Join.2\Merging distance = 0,001mm
+P105: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Join.2\Angular threshold = 0,5deg
+P106: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Join.2\Activity = true
+P107: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.7\Activity = true
+P108: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.7\AbsoluteAxis\Activity = true
+P109: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.7\Projection.2\Activity = true
+P110: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.7\Projection.3\Activity = true
+P111: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.10\Activity = true
+P112: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.10\AbsoluteAxis\Activity = true
+P113: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.10\Intersection.1\Activity = true
+P114: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.7\Activity = true
+P115: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.11\Activity = true
+P116: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.11\AbsoluteAxis\Activity = true
+P117: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.11\Intersection.1\Activity = true
+P118: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.8\Activity = true
+P119: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Join.3\Merging distance = 0,001mm
+P120: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Join.3\Angular threshold = 0,5deg
+P121: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Join.3\Activity = true
+P122: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Plane.12\Activity = true
+P123: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Activity = true
+P124: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\AbsoluteAxis\Activity = true
+P125: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.1\Activity = true
+P126: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.1\Mode = CstAttr_Mode_Constrained
+P127: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.2\Activity = true
+P128: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.2\Mode = CstAttr_Mode_Constrained
+P129: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.3\Activity = true
+P130: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.3\Mode = CstAttr_Mode_Constrained
+P131: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.4\Activity = true
+P132: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Sketch.20\Parallelism.4\Mode = CstAttr_Mode_Constrained
+P133: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Fill.32\Activity = true
+P134: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\verschiedene_Schnittebenen_und_aufdicken\Split.45\Activity = true
+P135: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\CloseSurface.2\Activity = true
+P136: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Neuvernetzung_Handsegmentierung_Aortenwurzel\Activity = true
+P137: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie1\Length = 0,909mm
+P138: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie1\X = -0,922949846
+P139: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie1\Y = -0,188005507
+P140: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie1\Z = -0,335883181
+P141: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie1\Activity = true
+P142: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie2\Length = 0,732mm
+P143: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie2\X = 0,339316339
+P144: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie2\Y = -0,389503439
+P145: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie2\Z = -0,85624266
+P146: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie2\Activity = true
+P147: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie3\Length = 0,404mm
+P148: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie3\X = 0,873420073
+P149: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie3\Y = -0,383149427
+P150: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie3\Z = -0,300555972
+P151: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie3\Activity = true
+P152: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie4\X = 0mm
+P153: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie4\Y = 0mm
+P154: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie4\Z = 0mm
+P155: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie4\Activity = true
+P156: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie5\Length = 0,704mm
+P157: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie5\X = 0,514813629
+P158: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie5\Y = 0,677135326
+P159: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie5\Z = -0,525789575
+P160: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie5\Activity = true
+P161: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie6\Length = 0,837mm
+P162: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie6\X = -0,335641161
+P163: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie6\Y = -0,50973212
+P164: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie6\Z = -0,792160449
+P165: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie6\Activity = true
+P166: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie7\Length = 0,742mm
+P167: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie7\X = -0,460858841
+P168: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie7\Y = 0,00660244
+P169: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie7\Z = 0,887448892
+P170: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Markanter_Punkt_Aortengeometrie7\Activity = true
+P171: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.6\Activity = true
+P172: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.8\Start = 0mm
+P173: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.8\End = 0mm
+P174: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.8\Activity = true
+P175: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.9\Start = 0mm
+P176: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.9\End = 0mm
+P177: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.9\Activity = true
+P178: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.10\Start = 0mm
+P179: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.10\End = 0mm
+P180: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.10\Activity = true
+P181: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Plane.5\Activity = true
+P182: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Activity = true
+P183: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\AbsoluteAxis\Activity = true
+P184: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Projection.1\Activity = true
+P185: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Projection.2\Activity = true
+P186: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Offset.7\Offset = 0,2mm
+P187: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Offset.7\Activity = true
+P188: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Offset.7\Mode = CstAttr_Mode_Constrained
+P189: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Offset.14\Offset = 0,2mm
+P190: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Offset.14\Activity = true
+P191: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Offset.14\Mode = CstAttr_Mode_Constrained
+P192: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Intersection.1\Activity = true
+P193: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Coincidence.15\Activity = true
+P194: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Coincidence.15\Mode = CstAttr_Mode_Constrained
+P195: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Coincidence.16\Activity = true
+P196: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.12\Coincidence.16\Mode = CstAttr_Mode_Constrained
+P197: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Plane.6\Activity = true
+P198: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Activity = true
+P199: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\AbsoluteAxis\Activity = true
+P200: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.1\Activity = true
+P201: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.1\Mode = CstAttr_Mode_Constrained
+P202: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Intersection.1\Activity = true
+P203: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.10\Activity = true
+P204: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.10\Mode = CstAttr_Mode_Constrained
+P205: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.11\Activity = true
+P206: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.11\Mode = CstAttr_Mode_Constrained
+P207: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.14\Activity = true
+P208: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Coincidence.14\Mode = CstAttr_Mode_Constrained
+P209: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Intersection.4\Activity = true
+P210: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Intersection.5\Activity = true
+P211: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Offset.22\Offset = 0,2mm
+P212: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Offset.22\Activity = true
+P213: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Offset.22\Mode = CstAttr_Mode_Constrained
+P214: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Offset.24\Offset = 0,2mm
+P215: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Offset.24\Activity = true
+P216: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.14\Offset.24\Mode = CstAttr_Mode_Constrained
+P217: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Plane.7\Activity = true
+P218: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Activity = true
+P219: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\AbsoluteAxis\Activity = true
+P220: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Intersection.3\Activity = true
+P221: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Coincidence.1\Activity = true
+P222: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Coincidence.1\Mode = CstAttr_Mode_Constrained
+P223: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Projection.1\Activity = true
+P224: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Projection.2\Activity = true
+P225: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Offset.13\Offset = 0,2mm
+P226: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Offset.13\Activity = true
+P227: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Offset.13\Mode = CstAttr_Mode_Constrained
+P228: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Offset.15\Offset = 0,2mm
+P229: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Offset.15\Activity = true
+P230: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Offset.15\Mode = CstAttr_Mode_Constrained
+P231: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Coincidence.16\Activity = true
+P232: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.15\Coincidence.16\Mode = CstAttr_Mode_Constrained
+P233: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Spline.2\Activity = true
+P234: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Plane.8\Activity = true
+P235: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.16\Activity = true
+P236: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.16\AbsoluteAxis\Activity = true
+P237: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.16\Projection.3\Activity = true
+P238: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.16\Projection.4\Activity = true
+P239: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.16\Projection.5\Activity = true
+P240: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.16\Projection.6\Activity = true
+P241: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Sketch.16\Projection.7\Activity = true
+P242: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.14\Start = 0mm
+P243: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.14\End = 0mm
+P244: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.14\Activity = true
+P245: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.15\Start = 0mm
+P246: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.15\End = 0mm
+P247: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.15\Activity = true
+P248: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.16\Start = 0mm
+P249: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.16\End = 0mm
+P250: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Line.16\Activity = true
+P251: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.13\Activity = true
+P252: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.14\Activity = true
+P253: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Split.17\Activity = true
+P254: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Spline.3\Activity = true
+P255: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Spline.4\Activity = true
+P256: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Split.19\Activity = true
+P257: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.17\Activity = true
+P258: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.18\Activity = true
+P259: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Spline.5\Activity = true
+P260: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Spline.6\Activity = true
+P261: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Split.21\Activity = true
+P262: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Split.22\Activity = true
+P263: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.19\Activity = true
+P264: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.20\Activity = true
+P265: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.5\Merging distance = 0,001mm
+P266: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.5\Angular threshold = 0,5deg
+P267: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.5\Activity = true
+P268: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extrapol.3\Length.5 = 1mm
+P269: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extrapol.3\Activity = true
+P270: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.15\First Offset = 0,4mm
+P271: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.15\Second Offset = 0mm
+P272: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.15\LateralTangencyObjectiveValue = 0,5deg
+P273: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.15\LateralMaxDeviationValue = 0,1mm
+P274: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.15\Activity = true
+P275: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.6\Merging distance = 0,001mm
+P276: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.6\Angular threshold = 0,5deg
+P277: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.6\Activity = true
+P278: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extrapol.4\Length.7 = 0,2mm
+P279: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extrapol.4\Activity = true
+P280: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.16\First Offset = 0,4mm
+P281: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.16\Second Offset = 0mm
+P282: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.16\LateralTangencyObjectiveValue = 0,5deg
+P283: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.16\LateralMaxDeviationValue = 0,1mm
+P284: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.16\Activity = true
+P285: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Spline.7\Activity = true
+P286: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.23\Activity = true
+P287: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.21\Activity = true
+P288: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Fill.22\Activity = true
+P289: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.7\Merging distance = 0,001mm
+P290: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.7\Angular threshold = 0,5deg
+P291: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.7\Activity = true
+P292: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extrapol.5\Length.9 = 1mm
+P293: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extrapol.5\Activity = true
+P294: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.17\First Offset = 0,4mm
+P295: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.17\Second Offset = 0mm
+P296: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.17\LateralTangencyObjectiveValue = 0,5deg
+P297: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.17\LateralMaxDeviationValue = 0,1mm
+P298: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\ThickSurface.17\Activity = true
+P299: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.10\Activity = true
+P300: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.11\Activity = true
+P301: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.13\Activity = true
+P302: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.12\Activity = true
+P303: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.17\Activity = true
+P304: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.18\Activity = true
+P305: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Extract.19\Activity = true
+P306: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.9\Merging distance = 0,001mm
+P307: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.9\Angular threshold = 0,5deg
+P308: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\veraltete_Klappenerstellung\Join.9\Activity = true
+P309: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Join.10\Merging distance = 0,001mm
+P310: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Join.10\Angular threshold = 0,5deg
+P311: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Join.10\Activity = true
+P312: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Offset.17\Offset = 7mm
+P313: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Offset.17\Activity = true
+P314: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Split.25\Activity = true
+P315: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Offset.23\Offset = 2mm
+P316: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Offset.23\Activity = true
+P317: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.17\Activity = true
+P318: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.17\AbsoluteAxis\Activity = true
+P319: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.17\Intersection.1\Activity = true
+P320: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.18\Activity = true
+P321: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.18\AbsoluteAxis\Activity = true
+P322: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.18\Intersection.1\Activity = true
+P323: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Spline.8\Activity = true
+P324: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Spline.9\Activity = true
+P325: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Spline.10\Activity = true
+P326: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Spline.11\Activity = true
+P327: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Spline.12\Activity = true
+P328: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Spline.13\Activity = true
+P329: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Spline.14\Activity = true
+P330: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.19\Activity = true
+P331: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.19\AbsoluteAxis\Activity = true
+P332: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Sketch.19\Intersection.1\Activity = true
+P333: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Split.40\Activity = true
+P334: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Split.41\Activity = true
+P335: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Fill.25\Activity = true
+P336: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Fill.26\Activity = true
+P337: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Fill.27\Activity = true
+P338: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Fill.28\Activity = true
+P339: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Fill.29\Activity = true
+P340: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Fill.30\Activity = true
+P341: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Split.42\Activity = true
+P342: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Split.43\Activity = true
+P343: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Fill.31\Activity = true
+P344: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.34\First Offset = 1mm
+P345: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.34\Second Offset = 0,9mm
+P346: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.34\LateralTangencyObjectiveValue = 0,5deg
+P347: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.34\LateralMaxDeviationValue = 0,1mm
+P348: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.34\Activity = true
+P349: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Join.13\Merging distance = 0,001mm
+P350: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Join.13\Angular threshold = 0,5deg
+P351: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\Join.13\Activity = true
+P352: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.35\First Offset = 1mm
+P353: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.35\Second Offset = 0,9mm
+P354: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.35\LateralTangencyObjectiveValue = 0,5deg
+P355: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.35\LateralMaxDeviationValue = 0,1mm
+P356: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.35\Activity = true
+P357: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.36\First Offset = 1mm
+P358: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.36\Second Offset = 0mm
+P359: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.36\LateralTangencyObjectiveValue = 0,5deg
+P360: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.36\LateralMaxDeviationValue = 0,1mm
+P361: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Nachmodellierung_linkes_Ventrikel\ThickSurface.36\Activity = true
+P362: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\ThickSurface.40\First Offset = 1mm
+P363: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\ThickSurface.40\Second Offset = 0,9mm
+P364: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\ThickSurface.40\LateralTangencyObjectiveValue = 0,5deg
+P365: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\ThickSurface.40\LateralMaxDeviationValue = 0,1mm
+P366: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\ThickSurface.40\Activity = true
+P367: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Plane.14\Activity = true
+P368: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Activity = true
+P369: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\AbsoluteAxis\Activity = true
+P370: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Projection.1\Activity = true
+P371: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Projection.2\Activity = true
+P372: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Projection.3\Activity = true
+P373: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Coincidence.1\Activity = true
+P374: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Coincidence.1\Mode = CstAttr_Mode_Constrained
+P375: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Intersection.1\Activity = true
+P376: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Coincidence.2\Activity = true
+P377: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Coincidence.2\Mode = CstAttr_Mode_Constrained
+P378: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Coincidence.4\Activity = true
+P379: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Coincidence.4\Mode = CstAttr_Mode_Constrained
+P380: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Offset.14\Offset = 0,4mm
+P381: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Offset.14\Activity = true
+P382: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Offset.14\Mode = CstAttr_Mode_Constrained
+P383: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Offset.16\Offset = 0,4mm
+P384: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Offset.16\Activity = true
+P385: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.21\Offset.16\Mode = CstAttr_Mode_Constrained
+P386: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Plane.15\Activity = true
+P387: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Activity = true
+P388: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\AbsoluteAxis\Activity = true
+P389: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Intersection.1\Activity = true
+P390: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Projection.1\Activity = true
+P391: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Projection.2\Activity = true
+P392: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Projection.3\Activity = true
+P393: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.1\Activity = true
+P394: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.1\Mode = CstAttr_Mode_Constrained
+P395: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.2\Activity = true
+P396: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.2\Mode = CstAttr_Mode_Constrained
+P397: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.3\Activity = true
+P398: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.3\Mode = CstAttr_Mode_Constrained
+P399: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.6\Activity = true
+P400: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Coincidence.6\Mode = CstAttr_Mode_Constrained
+P401: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Offset.14\Offset = 0,4mm
+P402: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Offset.14\Activity = true
+P403: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Offset.14\Mode = CstAttr_Mode_Constrained
+P404: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Offset.16\Offset = 0,4mm
+P405: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Offset.16\Activity = true
+P406: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.23\Offset.16\Mode = CstAttr_Mode_Constrained
+P407: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Plane.16\Activity = true
+P408: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Activity = true
+P409: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\AbsoluteAxis\Activity = true
+P410: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Intersection.1\Activity = true
+P411: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Projection.1\Activity = true
+P412: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Projection.2\Activity = true
+P413: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Projection.3\Activity = true
+P414: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Coincidence.1\Activity = true
+P415: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Coincidence.1\Mode = CstAttr_Mode_Constrained
+P416: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Coincidence.3\Activity = true
+P417: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Coincidence.3\Mode = CstAttr_Mode_Constrained
+P418: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Offset.11\Offset = 0,4mm
+P419: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Offset.11\Activity = true
+P420: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Offset.11\Mode = CstAttr_Mode_Constrained
+P421: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Offset.13\Offset = 0,4mm
+P422: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Offset.13\Activity = true
+P423: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.24\Offset.13\Mode = CstAttr_Mode_Constrained
+P424: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Plane.17\Activity = true
+P425: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.25\Activity = true
+P426: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.25\AbsoluteAxis\Activity = true
+P427: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.25\Projection.1\Activity = true
+P428: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.25\Projection.2\Activity = true
+P429: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.25\Projection.3\Activity = true
+P430: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.17\Start = 0mm
+P431: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.17\End = 0mm
+P432: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.17\Activity = true
+P433: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.18\Start = 0mm
+P434: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.18\End = 0mm
+P435: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.18\Activity = true
+P436: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.19\Start = 0mm
+P437: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.19\End = 0mm
+P438: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.19\Activity = true
+P439: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Spline.15\Activity = true
+P440: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Spline.16\Activity = true
+P441: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Split.46\Activity = true
+P442: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Spline.17\Tension.1 = 1
+P443: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Spline.17\Activity = true
+P444: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Offset.25\Offset = 2mm
+P445: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Offset.25\Activity = true
+P446: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\Activity = true
+P447: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\AbsoluteAxis\Activity = true
+P448: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\Projection.1\Activity = true
+P449: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\Projection.2\Activity = true
+P450: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\Projection.3\Activity = true
+P451: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\Projection.4\Activity = true
+P452: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\Projection.5\Activity = true
+P453: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Sketch.27\Projection.6\Activity = true
+P454: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.21\Start = 0mm
+P455: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.21\End = 0mm
+P456: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.21\Activity = true
+P457: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.22\Start = 0mm
+P458: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.22\End = 0mm
+P459: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.22\Activity = true
+P460: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Spline.21\Activity = true
+P461: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.23\Start = 0mm
+P462: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.23\End = 0mm
+P463: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.23\Activity = true
+P464: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.24\Start = 0mm
+P465: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.24\End = 0mm
+P466: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.24\Activity = true
+P467: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Spline.22\Activity = true
+P468: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.25\Start = 0mm
+P469: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.25\End = 0mm
+P470: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.25\Activity = true
+P471: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.26\Start = 0mm
+P472: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.26\End = 0mm
+P473: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.26\Activity = true
+P474: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Spline.23\Activity = true
+P475: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Split.47\Activity = true
+P476: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Split.49\Activity = true
+P477: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Split.51\Activity = true
+P478: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.27\Start = 0mm
+P479: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.27\End = 0mm
+P480: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.27\Activity = true
+P481: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.28\Start = 0mm
+P482: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.28\End = 0mm
+P483: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.28\Activity = true
+P484: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.29\Start = 0mm
+P485: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.29\End = 0mm
+P486: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.29\Activity = true
+P487: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.30\Start = 0mm
+P488: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.30\End = 0mm
+P489: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.30\Activity = true
+P490: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.31\Start = 0mm
+P491: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.31\End = 0mm
+P492: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.31\Activity = true
+P493: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.32\Start = 0mm
+P494: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.32\End = 0mm
+P495: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Line.32\Activity = true
+P496: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Hilfsfläche\Activity = true
+P497: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Hilfsfläche\Activity = true
+P498: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Hilfsfläche\Activity = true
+P499: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Hilfsfläche\Activity = true
+P500: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Hilfsfläche\Activity = true
+P501: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Hilfsfläche\Activity = true
+P502: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Klappenfläche\Activity = true
+P503: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Klappenfläche\Activity = true
+P504: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Klappenfläche\Activity = true
+P505: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Klappenfläche\Activity = true
+P506: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Klappenfläche\Activity = true
+P507: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Rekonstruktion_der_Klappen\Klappenfläche\Activity = true
+P508: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Join.14\Merging distance = 0,001mm
+P509: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Join.14\Angular threshold = 0,5deg
+P510: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Join.14\Activity = true
+P511: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.6\Length.11 = 1mm
+P512: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.6\Activity = true
+P513: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.41\First Offset = 0,6mm
+P514: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.41\Second Offset = 0,1mm
+P515: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.41\LateralTangencyObjectiveValue = 0,5deg
+P516: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.41\LateralMaxDeviationValue = 0,1mm
+P517: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.41\Activity = true
+P518: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Join.15\Merging distance = 0,001mm
+P519: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Join.15\Angular threshold = 0,5deg
+P520: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Join.15\Activity = true
+P521: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.7\Length.13 = 1mm
+P522: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.7\Activity = true
+P523: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.42\First Offset = 0,6mm
+P524: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.42\Second Offset = 0,1mm
+P525: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.42\LateralTangencyObjectiveValue = 0,5deg
+P526: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.42\LateralMaxDeviationValue = 0,1mm
+P527: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.42\Activity = true
+P528: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.9\Length.17 = 1mm
+P529: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.9\Activity = true
+P530: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.10\Length.19 = 1mm
+P531: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\Extrapol.10\Activity = true
+P532: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.43\First Offset = 0,6mm
+P533: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.43\Second Offset = 0,1mm
+P534: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.43\LateralTangencyObjectiveValue = 0,5deg
+P535: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.43\LateralMaxDeviationValue = 0,1mm
+P536: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.43\Activity = true
+P537: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.44\First Offset = 0,6mm
+P538: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.44\Second Offset = 0,1mm
+P539: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.44\LateralTangencyObjectiveValue = 0,5deg
+P540: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.44\LateralMaxDeviationValue = 0,1mm
+P541: Modell_Stratasys/Alphacam A.1\Bearbeitung_Modell\Wandstärke_der_Klappen\ThickSurface.44\Activity = true
+P542: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.3\Activity = true
+P543: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.4\Activity = true
+P544: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.5\Activity = true
+P545: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.6\Activity = true
+P546: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.7\Activity = true
+P547: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.8\Activity = true
+P548: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.9\Activity = true
+P549: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\Automatic Surface.10\Activity = true
+P550: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.3\Activity = true
+P551: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.4\Activity = true
+P552: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.5\Activity = true
+P553: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.6\Activity = true
+P554: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.7\Activity = true
+P555: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.8\Activity = true
+P556: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.9\Activity = true
+P557: Modell_Stratasys/Alphacam A.1\Verkalkungen_Bereich_Aortenwurzel\CloseSurface.10\Activity = true
+P558: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\nicht_relevant\Activity = true
+P559: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\Automatic Surface.11\Activity = true
+P560: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\Automatic Surface.14\Activity = true
+P561: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\Automatic Surface.15\Activity = true
+P562: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\Automatic Surface.16\Activity = true
+P563: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\CloseSurface.20\Activity = true
+P564: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\CloseSurface.21\Activity = true
+P565: Modell_Stratasys/Alphacam A.1\restliche_Verkalkungen\CloseSurface.22\Activity = true

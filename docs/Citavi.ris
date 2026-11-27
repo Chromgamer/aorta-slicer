@@ -1,0 +1,510 @@
+﻿TY  - JOUR
+AU  - Aoyama, Gakuto
+AU  - Zhao, Longfei
+AU  - Zhao, Shun
+AU  - Xue, Xiao
+AU  - Zhong, Yunxin
+AU  - Yamauchi, Haruo
+AU  - Tsukihara, Hiroyuki
+AU  - Maeda, Eriko
+AU  - Ino, Kenji
+AU  - Tomii, Naoki
+AU  - Takagi, Shu
+AU  - Sakuma, Ichiro
+AU  - Ono, Minoru
+AU  - Sakaguchi, Takuya
+T1  - Automatic Aortic Valve Cusps Segmentation from CT Images Based on the Cascading Multiple Deep Neural Networks
+JF  - Journal of imaging
+IS  - 1
+VL  - 8
+PY  - 2022
+U3  - Journal Article
+I. Sakuma has received research grants from Canon Medical Systems Corporation. G. Aoyama and T. Sakaguchi are Canon Medical Systems Corporation employees. L. Zhao, S. Zhao, X. Xue and Y. Zhong are Canon Medical Systems (CHINA) CO., LTD. employees. The other authors declare no conflict of interest.
+Journal Article
+I. Sakuma has received research grants from Canon Medical Systems Corporation. G. Aoyama and T. Sakaguchi are Canon Medical Systems Corporation employees. L. Zhao, S. Zhao, X. Xue and Y. Zhong are Canon Medical Systems (CHINA) CO., LTD. employees. The other authors declare no conflict of interest.
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\f8ad0069-baaf-4553-8fac-cd7663a593f1.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8780687
+AB  - Accurate morphological information on aortic valve cusps is critical in treatment planning. Image segmentation is necessary to acquire this information, but manual segmentation is tedious and time consuming. In this paper, we propose a fully automatic aortic valve cusps segmentation method from CT images by combining two deep neural networks, spatial configuration-Net for detecting anatomical landmarks and U-Net for segmentation of aortic valve components. A total of 258 CT volumes of end systolic and end diastolic phases, which include cases with and without severe calcifications, were collected and manually annotated for each aortic valve component. The collected CT volumes were split 6:2:2 for the training, validation and test steps, and our method was evaluated by five-fold cross validation. The segmentation was successful for all CT volumes with 69.26 s as mean processing time. For the segmentation results of the aortic root, the right-coronary cusp, the left-coronary cusp and the non-coronary cusp, mean Dice Coefficient were 0.95, 0.70, 0.69, and 0.67, respectively. There were strong correlations between measurement values automatically calculated based on the annotations and those based on the segmentation results. The results suggest that our method can be used to automatically obtain measurement values for aortic valve morphology.
+LA  - eng
+TS  - PubMed
+DO  - 10.3390/jimaging8010011
+PM  - 35049852
+AD  - Research and Development Center, Canon Medical Systems Corporation, 1385 Shimoishigami, Otawara 324-8550, Japan.
+Research and Development Center, Canon Medical Systems (CHINA) CO., LTD., Chao Yang District, Beijing 100015, China.
+Research and Development Center, Canon Medical Systems (CHINA) CO., LTD., Chao Yang District, Beijing 100015, China.
+Research and Development Center, Canon Medical Systems (CHINA) CO., LTD., Chao Yang District, Beijing 100015, China.
+Research and Development Center, Canon Medical Systems (CHINA) CO., LTD., Chao Yang District, Beijing 100015, China.
+The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan.
+The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan.
+School of Engineering, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8654, Japan.
+The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan.
+The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan.
+School of Engineering, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8654, Japan.
+School of Engineering, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8654, Japan.
+School of Engineering, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8654, Japan.
+The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan.
+Research and Development Center, Canon Medical Systems Corporation, 1385 Shimoishigami, Otawara 324-8550, Japan.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+AU  - Elattar, Mustafa
+AU  - Wiegerinck, Esther
+AU  - van Kesteren, Floortje
+AU  - Dubois, Lucile
+AU  - Planken, Nils
+AU  - Vanbavel, Ed
+AU  - Baan, Jan
+AU  - Marquering, Henk
+T1  - Automatic aortic root landmark detection in CTA images for preprocedural planning of transcatheter aortic valve implantation
+JF  - The international journal of cardiovascular imaging
+SP  - 501
+EP  - 511
+IS  - 3
+VL  - 32
+PY  - 2016
+U3  - Journal Article
+Research Support, Non-U.S. Gov't
+Validation Study
+Journal Article
+Research Support, Non-U.S. Gov't
+Validation Study
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\fb594668-e9fd-4972-96be-165a8f5823d8.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4751164
+AB  - Transcatheter aortic valve implantation is currently a well-established minimal invasive treatment option for patients with severe aortic valve stenosis. CT Angiography is used for the pre-operative planning and sizing of the prosthesis. To reduce the inconsistency in sizing due to interobserver variability, we introduce and evaluate an automatic aortic root landmarks detection method to determine the sizing parameters. The proposed algorithm detects the sinotubular junction, two coronary ostia, and three valvular hinge points on a segmented aortic root surface. Using these aortic root landmarks, the automated method determines annulus radius, annulus orientation, and distance from annulus plane to right and left coronary ostia. Validation is performed by the comparison with manual measurements of two observers for 40 CTA image datasets. Detection of landmarks showed high accuracy where the mean distance between the automatically detected and reference landmarks was 2.81 ± 2.08 mm, comparable to the interobserver variation of 2.67 ± 2.52 mm. The mean annulus to coronary ostium distance was 16.9 ± 3.3 and 17.1 ± 3.3 mm for the automated and the reference manual measurements, respectively, with a mean paired difference of 1.89 ± 1.71 mm and interobserver mean paired difference of 1.38 ± 1.52 mm. Automated detection of aortic root landmarks enables automated sizing with good agreement with manual measurements, which suggests applicability of the presented method in current clinical practice.
+LA  - eng
+TS  - PubMed
+DO  - 10.1007/s10554-015-0793-9
+PM  - 26498339
+AD  - Biomedical Engineering and Physics, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands. mustafa.elattar@gmail.com.
+Heartcenter, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+Heartcenter, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+Radiology, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+Biomedical Engineering, Polytech Lyon, Université Claude Bernard Lyon, Villeurbanne, France.
+Radiology, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+Biomedical Engineering and Physics, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+Heartcenter, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+Biomedical Engineering and Physics, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+Radiology, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+SN  - 2375-2548
+AU  - Haghiashtiani, Ghazaleh
+AU  - Qiu, Kaiyan
+AU  - Zhingre Sanchez, Jorge D.
+AU  - Fuenning, Zachary J.
+AU  - Nair, Priya
+AU  - Ahlberg, Sarah E.
+AU  - Iaizzo, Paul A.
+AU  - McAlpine, Michael C.
+T1  - 3D printed patient-specific aortic root models with internal sensors for minimally invasive applications
+JF  - Science advances
+SP  - eabb4641
+IS  - 35
+VL  - 6
+PY  - 2020
+U3  - Journal Article
+Research Support, Non-U.S. Gov't
+Journal Article
+Research Support, Non-U.S. Gov't
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\03dd8d05-a56a-4311-a457-8419bb0a7d9a.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455187
+AB  - Minimally invasive surgeries have numerous advantages, yet complications may arise from limited knowledge about the anatomical site targeted for the delivery of therapy. Transcatheter aortic valve replacement (TAVR) is a minimally invasive procedure for treating aortic stenosis. Here, we demonstrate multimaterial three-dimensional printing of patient-specific soft aortic root models with internally integrated electronic sensor arrays that can augment testing for TAVR preprocedural planning. We evaluated the efficacies of the models by comparing their geometric fidelities with postoperative data from patients, as well as their in vitro hemodynamic performances in cases with and without leaflet calcifications. Furthermore, we demonstrated that internal sensor arrays can facilitate the optimization of bioprosthetic valve selections and in vitro placements via mapping of the pressures applied on the critical regions of the aortic anatomies. These models may pave exciting avenues for mitigating the risks of postoperative complications and facilitating the development of next-generation medical devices.
+LA  - eng
+TS  - PubMed
+DO  - 10.1126/sciadv.abb4641
+PM  - 32923641
+AD  - Department of Mechanical Engineering, University of Minnesota, Minneapolis, MN 55455, USA.
+Department of Mechanical Engineering, University of Minnesota, Minneapolis, MN 55455, USA.
+Department of Biomedical Engineering, University of Minnesota, Minneapolis, MN 55455, USA.
+Department of Surgery, University of Minnesota, Minneapolis, MN 55455, USA.
+Department of Mechanical Engineering, University of Minnesota, Minneapolis, MN 55455, USA.
+Medtronic, Mounds View, MN 55112, USA.
+Medtronic, Mounds View, MN 55112, USA.
+Department of Biomedical Engineering, University of Minnesota, Minneapolis, MN 55455, USA.
+Department of Surgery, University of Minnesota, Minneapolis, MN 55455, USA.
+Institute for Engineering in Medicine, University of Minnesota, Minneapolis, MN 55455, USA.
+Department of Mechanical Engineering, University of Minnesota, Minneapolis, MN 55455, USA.
+Institute for Engineering in Medicine, University of Minnesota, Minneapolis, MN 55455, USA.
+M4  - Citavi
+ER  -
+
+TY  - CHAP
+SN  - 978-3-642-38898-9
+AU  - Housden, R. James
+AU  - Basra, Mandeep
+AU  - Ma, YingLiang
+AU  - King, Andrew P.
+AU  - Bullens, Roland
+AU  - Child, Nick
+AU  - Gill, Jaswinder
+AU  - Rinaldi, C. Aldo
+AU  - Parish, Victoria
+AU  - Rhode, Kawal S.
+T1  - Three-Modality Registration for Guidance of Minimally Invasive Cardiac Interventions
+T2  - Functional Imaging and Modeling of the Heart
+ED  - Hutchison, David
+ED  - Kanade, Takeo
+ED  - Kittler, Josef
+ED  - Kleinberg, Jon M.
+ED  - Mattern, Friedemann
+ED  - Mitchell, John C.
+ED  - Naor, Moni
+ED  - Nierstrasz, Oscar
+ED  - Pandu Rangan, C.
+ED  - Steffen, Bernhard
+ED  - Sudan, Madhu
+ED  - Terzopoulos, Demetri
+ED  - Tygar, Doug
+ED  - Vardi, Moshe Y.
+ED  - Weikum, Gerhard
+ED  - Ourselin, Sébastien
+ED  - Rueckert, Daniel
+ED  - Smith, Nicolas
+PY  - 2013
+CY  - Berlin, Heidelberg
+PB  - Springer Berlin Heidelberg
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\15153c9b-f78a-b47d-f26a-4fccc1c07d00.pdf
+VL  - 7945
+SP  - 158
+EP  - 165
+T3  - Lecture Notes in Computer Science
+TS  - CrossRef
+DO  - 10.1007/978-3-642-38899-6_19
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+AU  - Inomata, Soichiro
+AU  - Yoshimura, Takaaki
+AU  - Tang, Minghui
+AU  - Ichikawa, Shota
+AU  - Sugimori, Hiroyuki
+T1  - Automatic Aortic Valve Extraction Using Deep Learning with Contrast-Enhanced Cardiac CT Images
+JF  - Journal of cardiovascular development and disease
+IS  - 1
+VL  - 12
+PY  - 2024
+U3  - Journal Article
+The authors declare no conflicts of interest.
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\29a8d7b3-12a4-4a1c-9d94-0bb1439cecaf.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11766280
+AB  - PURPOSE
+This study evaluates the use of deep learning techniques to automatically extract and delineate the aortic valve annulus region from contrast-enhanced cardiac CT images. Two approaches, namely, segmentation and object detection, were compared to determine their accuracy.
+MATERIALS AND METHODS
+A dataset of 32 contrast-enhanced cardiac CT scans was analyzed. The segmentation approach utilized the DeepLabv3+ model, while the object detection approach employed YOLOv2. The dataset was augmented through rotation and scaling, and five-fold cross-validation was applied. The accuracy of both methods was evaluated using the Dice similarity coefficient (DSC), and their performance in estimating the aortic valve annulus area was compared.
+RESULTS
+The object detection approach achieved a mean DSC of 0.809, significantly outperforming the segmentation approach, which had a mean DSC of 0.711. Object detection also demonstrated higher precision and recall, with fewer false positives and negatives. The aortic valve annulus area estimation had a mean error of 2.55 mm.
+CONCLUSIONS
+Object detection showed superior performance in identifying the aortic valve annulus region, suggesting its potential for clinical application in cardiac imaging. The results highlight the promise of deep learning in improving the accuracy and efficiency of preoperative planning for cardiovascular interventions.
+LA  - eng
+TS  - PubMed
+DO  - 10.3390/jcdd12010003
+PM  - 39852281
+AD  - Graduate School of Health Sciences, Hokkaido University, Sapporo 060-0812, Japan.
+Department of Health Sciences and Technology, Faculty of Health Sciences, Hokkaido University, Sapporo 060-0812, Japan.
+Department of Medical Physics, Hokkaido University Hospital, Sapporo 060-8648, Japan.
+Global Center for Biomedical Science and Engineering, Faculty of Medicine, Hokkaido University, Sapporo 060-8638, Japan.
+Clinical AI Human Resources Development Program, Faculty of Medicine, Hokkaido University, Sapporo 060-8648, Japan.
+Clinical AI Human Resources Development Program, Faculty of Medicine, Hokkaido University, Sapporo 060-8648, Japan.
+Department of Diagnostic Imaging, Faculty of Medicine and Graduate School of Medicine, Hokkaido University, Sapporo 060-8638, Japan.
+Department of Radiological Technology, School of Health Sciences, Faculty of Medicine, Niigata University, Niigata 951-8518, Japan.
+Institute for Research Administration, Niigata University, Niigata 950-2181, Japan.
+Global Center for Biomedical Science and Engineering, Faculty of Medicine, Hokkaido University, Sapporo 060-8638, Japan.
+Clinical AI Human Resources Development Program, Faculty of Medicine, Hokkaido University, Sapporo 060-8648, Japan.
+Department of Biomedical Science and Engineering, Faculty of Health Sciences, Hokkaido University, Sapporo 060-0812, Japan.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+SN  - 2297-055X
+AU  - Lasso, Andras
+AU  - Herz, Christian
+AU  - Nam, Hannah
+AU  - Cianciulli, Alana
+AU  - Pieper, Steve
+AU  - Drouin, Simon
+AU  - Pinter, Csaba
+AU  - St-Onge, Samuelle
+AU  - Vigil, Chad
+AU  - Ching, Stephen
+AU  - Sunderland, Kyle
+AU  - Fichtinger, Gabor
+AU  - Kikinis, Ron
+AU  - Jolley, Matthew A.
+T1  - SlicerHeart: An open-source computing platform for cardiac image analysis and modeling
+JF  - Frontiers in cardiovascular medicine
+SP  - 886549
+VL  - 9
+PY  - 2022
+U3  - Journal Article
+Review
+CP is a contracted developer employed by Pixel Medical. SP is a software architect at Isomics, Inc. Both Pixel and Isomics are companies which support open-source software. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\61ced3c7-b44e-4001-a1ec-8d502fb8ea08.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9485637
+AB  - Cardiovascular disease is a significant cause of morbidity and mortality in the developed world. 3D imaging of the heart's structure is critical to the understanding and treatment of cardiovascular disease. However, open-source tools for image analysis of cardiac images, particularly 3D echocardiographic (3DE) data, are limited. We describe the rationale, development, implementation, and application of SlicerHeart, a cardiac-focused toolkit for image analysis built upon 3D Slicer, an open-source image computing platform. We designed and implemented multiple Python scripted modules within 3D Slicer to import, register, and view 3DE data, including new code to volume render and crop 3DE. In addition, we developed dedicated workflows for the modeling and quantitative analysis of multi-modality image-derived heart models, including heart valves. Finally, we created and integrated new functionality to facilitate the planning of cardiac interventions and surgery. We demonstrate application of SlicerHeart to a diverse range of cardiovascular modeling and simulation including volume rendering of 3DE images, mitral valve modeling, transcatheter device modeling, and planning of complex surgical intervention such as cardiac baffle creation. SlicerHeart is an evolving open-source image processing platform based on 3D Slicer initiated to support the investigation and treatment of congenital heart disease. The technology in SlicerHeart provides a robust foundation for 3D image-based investigation in cardiovascular medicine.
+LA  - eng
+TS  - PubMed
+DO  - 10.3389/fcvm.2022.886549
+PM  - 36148054
+AD  - Laboratory for Percutaneous Surgery, School of Computing, Queen's University, Kingston, ON, Canada.
+Department of Anesthesiology and Critical Care Medicine, Children's Hospital of Philadelphia, Philadelphia, PA, United States.
+Department of Anesthesiology and Critical Care Medicine, Children's Hospital of Philadelphia, Philadelphia, PA, United States.
+Department of Anesthesiology and Critical Care Medicine, Children's Hospital of Philadelphia, Philadelphia, PA, United States.
+Isomics, Inc., Boston, MA, United States.
+Software and Information Technology Engineering, École de Technologie Supérieure, Montreal, QC, Canada.
+Pixel Medical, Kingston, ON, Canada.
+Software and Information Technology Engineering, École de Technologie Supérieure, Montreal, QC, Canada.
+Department of Anesthesiology and Critical Care Medicine, Children's Hospital of Philadelphia, Philadelphia, PA, United States.
+Department of Anesthesiology and Critical Care Medicine, Children's Hospital of Philadelphia, Philadelphia, PA, United States.
+Laboratory for Percutaneous Surgery, School of Computing, Queen's University, Kingston, ON, Canada.
+Laboratory for Percutaneous Surgery, School of Computing, Queen's University, Kingston, ON, Canada.
+Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, United States.
+Department of Anesthesiology and Critical Care Medicine, Children's Hospital of Philadelphia, Philadelphia, PA, United States.
+Division of Cardiology, Children's Hospital of Philadelphia, Philadelphia, PA, United States.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+SN  - 2045-9769
+AU  - Ma, Yanyan
+AU  - Mao, Yu
+AU  - Zhu, Guangyu
+AU  - Yang, Jian
+T1  - Application of cardiovascular 3-dimensional printing in Transcatheter aortic valve replacement
+JF  - Cell regeneration (London, England)
+SP  - 35
+IS  - 1
+VL  - 11
+PY  - 2022
+U3  - Journal Article
+Review
+Journal Article
+Review
+The authors declare no competing interests.
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\a50bcaf1-58f1-45d4-86af-47ed5bafbfca.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9485371
+AB  - Transcatheter aortic valve replacement (TAVR) has been performed for nearly 20 years, with reliable safety and efficacy in moderate- to high-risk patients with aortic stenosis or regurgitation, with the advantage of less trauma and better prognosis than traditional open surgery. However, because surgeons have not been able to obtain a full view of the aortic root, 3-dimensional printing has been used to reconstruct the aortic root so that they could clearly and intuitively understand the specific anatomical structure. In addition, the 3D printed model has been used for the in vitro simulation of the planned procedures to predict the potential complications of TAVR, the goal being to provide guidance to reasonably plan the procedure to achieve the best outcome. Postprocedural 3D printing can be used to understand the depth, shape, and distribution of the stent. Cardiovascular 3D printing has achieved remarkable results in TAVR and has a great potential.
+LA  - eng
+TS  - PubMed
+DO  - 10.1186/s13619-022-00129-4
+PM  - 36121512
+AD  - Department of Cardiovascular Surgery, Xijing Hospital, Air Force Medical University, 127 Changle West Road, Xi'an, 710032, Shaanxi, China.
+Department of Cardiovascular Surgery, Xijing Hospital, Air Force Medical University, 127 Changle West Road, Xi'an, 710032, Shaanxi, China.
+School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an, China.
+Department of Cardiovascular Surgery, Xijing Hospital, Air Force Medical University, 127 Changle West Road, Xi'an, 710032, Shaanxi, China. yangjian1212@hotmail.com.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+SN  - 2296-4185
+AU  - Mao, Yu
+AU  - Zhu, Guangyu
+AU  - Yang, Tingting
+AU  - Lange, Ruediger
+AU  - Noterdaeme, Timothée
+AU  - Ma, Chenming
+AU  - Yang, Jian
+T1  - Rapid segmentation of computed tomography angiography images of the aortic valve: the efficacy and clinical value of a deep learning algorithm
+JF  - Frontiers in bioengineering and biotechnology
+SP  - 1285166
+VL  - 12
+PY  - 2024
+U3  - Journal Article
+Author CM was employed by Nanjing Saint Medical Technology Co., Ltd. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\0c40be17-3a8f-4abc-9222-ff81daf6c018.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11169779
+AB  - OBJECTIVES
+The goal of this study was to explore the reliability and clinical value of fast, accurate automatic segmentation of the aortic root based on a deep learning tool compared with computed tomography angiography.
+METHODS
+A deep learning tool for automatic 3-dimensional aortic root reconstruction, the CVPILOT system (TAVIMercy Data Technology Ltd., Nanjing, China), was trained and tested using computed tomography angiography scans collected from 183 patients undergoing transcatheter aortic valve replacement from January 2021 to December 2022. The quality of the reconstructed models was assessed using validation data sets and evaluated clinically by experts.
+RESULTS
+The segmentation of the ascending aorta and the left ventricle attained Dice similarity coefficients (DSC) of 0.9806/0.9711 and 0.9603/0.9643 for the training and validation sets, respectively. The leaflets had a DSC of 0.8049/0.7931, and the calcification had a DSC of 0.8814/0.8630. After 6 months of application, the system modeling time was reduced to 19.83 s.
+CONCLUSION
+For patients undergoing transcatheter aortic valve replacement, the CVPILOT system facilitates clinical workflow. The reliable evaluation quality of the platform indicates broad clinical application prospects in the future.
+LA  - eng
+TS  - PubMed
+DO  - 10.3389/fbioe.2024.1285166
+PM  - 38872900
+AD  - Department of Cardiovascular Surgery, Xijing Hospital, Air Force Medical University, Xi'an, China.
+School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an, Shaanxi, China.
+School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an, Shaanxi, China.
+Department of Cardiovascular Surgery, German Heart Center Munich, Munich, Germany.
+Department of Cardiology, Hospital of Liege University, Liege, Belgium.
+Nanjing Saint Medical Technology Co., Ltd., Nanjing, China.
+Department of Cardiovascular Surgery, Xijing Hospital, Air Force Medical University, Xi'an, China.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+AU  - Ripley, Beth
+AU  - Kelil, Tatiana
+AU  - Cheezum, Michael K.
+AU  - Goncalves, Alexandra
+AU  - Di Carli, Marcelo F.
+AU  - Rybicki, Frank J.
+AU  - Steigner, Mike
+AU  - Mitsouras, Dimitrios
+AU  - Blankstein, Ron
+T1  - 3D printing based on cardiac CT assists anatomic visualization prior to transcatheter aortic valve replacement
+JF  - Journal of cardiovascular computed tomography
+SP  - 28
+EP  - 36
+IS  - 1
+VL  - 10
+PY  - 2016
+U3  - Clinical Trial
+Journal Article
+Research Support, N.I.H., Extramural
+Research Support, Non-U.S. Gov't
+The authors have no conflicts of interest
+Clinical Trial
+Journal Article
+Research Support, N.I.H., Extramural
+Research Support, Non-U.S. Gov't
+The authors have no conflicts of interest
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\cf63eb59-bb4c-4ba0-8da4-f7511915d8f0.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5573584
+AB  - BACKGROUND
+3D printing is a promising technique that may have applications in medicine, and there is expanding interest in the use of patient-specific 3D models to guide surgical interventions.
+OBJECTIVE
+To determine the feasibility of using cardiac CT to print individual models of the aortic root complex for transcatheter aortic valve replacement (TAVR) planning as well as to determine the ability to predict paravalvular aortic regurgitation (PAR).
+METHODS
+This retrospective study included 16 patients (9 with PAR identified on blinded interpretation of post-procedure trans-thoracic echocardiography and 7 age, sex, and valve size-matched controls with no PAR). 3D printed models of the aortic root were created from pre-TAVR cardiac computed tomography data. These models were fitted with printed valves and predictions regarding post-implant PAR were made using a light transmission test.
+RESULTS
+Aortic root 3D models were highly accurate, with excellent agreement between annulus measurements made on 3D models and those made on corresponding 2D data (mean difference of -0.34 mm, 95% limits of agreement: ± 1.3 mm). The 3D printed valve models were within 0.1 mm of their designed dimensions. Examination of the fit of valves within patient-specific aortic root models correctly predicted PAR in 6 of 9 patients (6 true positive, 3 false negative) and absence of PAR in 5 of 7 patients (5 true negative, 2 false positive).
+CONCLUSIONS
+Pre-TAVR 3D-printing based on cardiac CT provides a unique patient-specific method to assess the physical interplay of the aortic root and implanted valves. With additional optimization, 3D models may complement traditional techniques used for predicting which patients are more likely to develop PAR.
+LA  - eng
+TS  - PubMed
+DO  - 10.1016/j.jcct.2015.12.004
+PM  - 26732862
+AD  - Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.
+Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.
+Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA; Department of Medicine (Cardiovascular Division), Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.
+Department of Medicine (Cardiovascular Division), Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA; University of Porto Medical School, Porto, Portugal.
+Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA; Department of Medicine (Cardiovascular Division), Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.
+The Ottawa Hospital Research Institute and Department of Radiology, The University of Ottawa, Ottawa, ON, Canada.
+Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.
+Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.
+Department of Radiology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA; Department of Medicine (Cardiovascular Division), Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA. Electronic address: rblankstein@partners.org.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+SN  - 2075-4418
+AU  - Santaló-Corcoy, Marcel
+AU  - Corbin, Denis
+AU  - Tastet, Olivier
+AU  - Lesage, Frédéric
+AU  - Modine, Thomas
+AU  - Asgar, Anita
+AU  - Ben Ali, Walid
+T1  - TAVI-PREP: A Deep Learning-Based Tool for Automated Measurements Extraction in TAVI Planning
+JF  - Diagnostics (Basel, Switzerland)
+IS  - 20
+VL  - 13
+PY  - 2023
+U3  - Journal Article
+The authors declare no conflict of interest.
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10606167
+AB  - BACKGROUND
+Transcatheter aortic valve implantation (TAVI) is a less invasive alternative to open-heart surgery for treating severe aortic stenosis. Despite its benefits, the risk of procedural complications necessitates careful preoperative planning.
+METHODS
+This study proposes a fully automated deep learning-based method, TAVI-PREP, for pre-TAVI planning, focusing on measurements extracted from computed tomography (CT) scans. The algorithm was trained on the public MM-WHS dataset and a small subset of private data. It uses MeshDeformNet for 3D surface mesh generation and a 3D Residual U-Net for landmark detection. TAVI-PREP is designed to extract 22 different measurements from the aortic valvular complex. A total of 200 CT-scans were analyzed, and automatic measurements were compared to the ones made manually by an expert cardiologist. A second cardiologist analyzed 115 scans to evaluate inter-operator variability.
+RESULTS
+High Pearson correlation coefficients between the expert and the algorithm were obtained for most parameters (0.90-0.97), except for left and right coronary height (0.8 and 0.72, respectively). Similarly, the mean absolute relative error was within 5% for most measurements, except for left and right coronary height (11.6% and 16.5%, respectively). A greater consensus was observed among experts than when compared to the automatic approach, with TAVI-PREP showing no discernable bias towards either the lower or higher ends of the measurement spectrum.
+CONCLUSIONS
+TAVI-PREP provides reliable and time-efficient measurements of the aortic valvular complex that could aid clinicians in the preprocedural planning of TAVI procedures.
+LA  - eng
+TS  - PubMed
+DO  - 10.3390/diagnostics13203181
+PM  - 37892002
+AD  - Montreal Heart Institute, Montreal, QC H1T 1C8, Canada.
+Faculty of Medicine, University of Montreal, Montreal, QC H3T 1J4, Canada.
+Montreal Heart Institute, Montreal, QC H1T 1C8, Canada.
+Montreal Heart Institute, Montreal, QC H1T 1C8, Canada.
+Montreal Heart Institute, Montreal, QC H1T 1C8, Canada.
+Faculty of Medicine, University of Montreal, Montreal, QC H3T 1J4, Canada.
+Department of Electrical Engineering, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada.
+Hôpital Haut Lévêque Bordeaux, 33600 Pessac, France.
+Montreal Heart Institute, Montreal, QC H1T 1C8, Canada.
+Faculty of Medicine, University of Montreal, Montreal, QC H3T 1J4, Canada.
+Montreal Heart Institute, Montreal, QC H1T 1C8, Canada.
+Faculty of Medicine, University of Montreal, Montreal, QC H3T 1J4, Canada.
+M4  - Citavi
+ER  -
+
+TY  - JOUR
+AU  - Thorburn, Casey
+AU  - Abdel-Razek, Omar
+AU  - Fagan, Susan
+AU  - Pearce, Neil
+AU  - Furey, Michael
+AU  - Harris, Scott
+AU  - Bartellas, Michael
+AU  - Adams, Corey
+T1  - Three-dimensional printing for assessment of paravalvular leak in transcatheter aortic valve implantation
+JF  - Journal of cardiothoracic surgery
+SP  - 211
+IS  - 1
+VL  - 15
+PY  - 2020
+U3  - Journal Article
+The authors declare that they have no competing interests.
+Journal Article
+The authors declare that they have no competing interests.
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\7bcac756-35c2-434c-82a5-58f3618132b1.pdf
+L2  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7405457
+AB  - BACKGROUND
+Three-dimensional (3D) models have the unique ability to replicate individualized cardiac anatomy and may therefore provide clinical benefit. Transcatheter aortic valve implantation (TAVI) currently relies on preoperative imaging for accurate valve sizing, type of valve used, and avoidance of complications. Three-dimensional (3D) modelling may provide benefit for optimal preoperative TAVI planning. The goal of this study is to assess the utility of 3D modelling in the prediction of paravalvular leak (PVL) post TAVI.
+METHODS
+Retrospective analysis of five patients who underwent TAVI at our center. Pre-operative cardiac gated CT images were utilized to create a 3D printed model with true size aortic root dimensions, including the coronary artery ostium location and left ventricular outflow tract. Deployment of the corresponding model and size TAVI valve into the created 3D model at a similar depth of implantation via fluoroscopy was performed for each patient. Degree of PVL was assessed using a closed system with water infusion under pressure over a duration of 5 s. Correlation was made between the volume obtained in the closed loop model during the pressurized period and the degree of PVL reported on the patients post TAVI placement on transthoracic echocardiogram.
+RESULTS
+One female, and four males (age in years ranged from 68 to 87) underwent successful TAVI (0% 30-day mortality). PVL on post procedure TTE ranged from none to trivial. Successful deployment of TAVI valves inside the 3D model occurred in all cases. The average volume of water collected on three trials over 5 s ranged between 19.1-24.1 ml A multivariate linear regression showed significant association between the degree of PVL reported on post-operative transthoracic echocardiogram and the amount of volume detected in the 3D model (difference: -3.9657, 95% CI: (- 4.6761,-3.2554), p < 0.001).
+CONCLUSIONS
+Our experiments show that replicated 3D models have potential clinical utilization in predicting PVL in the TAVI population. Future research into the role of 3D modelling in the field of TAVI should continue to be explored.
+LA  - eng
+TS  - PubMed
+DO  - 10.1186/s13019-020-01255-3
+PM  - 32758268
+AD  - Discipline of General Surgery, Memorial University of Newfoundland, St. John's, Canada.
+Discipline of Cardiology, University of Ottawa, Memorial University, Ottawa, Canada.
+Department of Cardiology, Memorial University of Newfoundland, St. John's, Canada.
+Department of Cardiology, Memorial University of Newfoundland, St. John's, Canada.
+Department of Cardiology, Memorial University of Newfoundland, St. John's, Canada.
+Department of Radiology, Memorial University, St. John's, Canada.
+Memorial University of Newfoundland, St. John's, Canada.
+Department of Cardiac Surgery, Memorial University of Newfoundland, 300 Prince Philip Drive, St. John's, NL, A1B 3V6, Canada. cadams@munmed.ca.
+M4  - Citavi
+ER  -
+
+TY  - CHAP
+SN  - 978-3-319-41500-0
+AU  - Torío, Laura
+AU  - Veiga, César
+AU  - Fernández, María
+AU  - Jiménez, Victor
+AU  - Paredes, Emilio
+AU  - Pazos, Pablo
+AU  - Calvo, Francisco
+AU  - Íñiguez, Andrés
+T1  - A Hybrid Model for Extracting the Aortic Valve in 3D Computerized Tomography and Its Application to Calculate a New Calcium Score Index
+T2  - Image Analysis and Recognition
+ED  - Campilho, Aurélio
+ED  - Karray, Fakhri
+PY  - 2016
+CY  - Cham
+PB  - Springer International Publishing
+L1  - C:\Users\user\AppData\Local\Swiss Academic Software\Citavi 7\ProjectCache\kyhz7f2ft8rk842q675bw0aq09cc0ohpnil41cq8fx7vlgm\Citavi Attachments\129a3457-154e-4dae-ab97-5136ca8f8584.pdf
+VL  - 9730
+SP  - 687
+EP  - 694
+T3  - Lecture Notes in Computer Science
+TS  - CrossRef
+DO  - 10.1007/978-3-319-41501-7_77
+M4  - Citavi
+ER  -
+

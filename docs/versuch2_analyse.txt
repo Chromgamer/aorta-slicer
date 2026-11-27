@@ -1,0 +1,63 @@
+=== Verbunden mit App: 3DEXPERIENCE ===
+Offene Fenster (3):
+  Fenster 1: 'Welcome Page'
+  Fenster 2: 'Physical Product00875850'
+  Fenster 3: 'Versuch2 A.1'
+
+Offene Editoren (3):
+  Editor 1: Kein ActiveObject ((-2147352567, 'Ausnahmefehler aufgetreten.', (0, 'CATIAEditor', 'The method ActiveObject failed', None, 0, -2147467259), None))
+
+--- Editor 2: ActiveObject Name='3D Shape00699306', Typ='Part' ---
+  Part Name='3D Shape00699306', Typ='Part'
+  Parent V_Name='3D Shape00699306', ExternalID='3sh-R1132101084684-00699306'
+  Bodies (1):
+    Body 1: 'PartBody' (InBooleanOperation=False)
+  HybridBodies / Geometrical Sets (0):
+  Parameters (0):
+  Relations (0):
+
+--- Editor 3: ActiveObject Name='3D Shape00646019 A.1', Typ='Part' ---
+  Part Name='3D Shape00646019 A.1', Typ='Part'
+  Parent V_Name='3D Shape00646019', ExternalID='3sh-R1132101084684-00646019'
+  Bodies (1):
+    Body 1: 'PartBody' (InBooleanOperation=False)
+      HybridShape 1: '405 Unnamed Series cropped segmentation_left ventricle of heart A.1.1' (Typ: CldGeom)
+      HybridShape 2: 'Automatic Surface.1' (Typ: HybridShape)
+      HybridShape 3: 'Plane.1' (Typ: HybridShapePlane3Points)
+      HybridShape 4: 'Plane.2' (Typ: HybridShapePlane3Points)
+      HybridShape 5: '405 Unnamed Series cropped segmentation_1_coronary artery A.1.1' (Typ: CldGeom)
+      HybridShape 6: 'Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).1' (Typ: CldGeom)
+      HybridShape 7: 'Disassemble (405 Unnamed Series cropped segmentation_1_coronary artery A.1.1).2' (Typ: CldGeom)
+      HybridShape 8: 'Automatic Surface.3' (Typ: HybridShape)
+      HybridShape 9: 'Automatic Surface.4' (Typ: HybridShape)
+      Sketch 1: 'Sketch.1'
+      Sketch 2: 'Sketch.2'
+  HybridBodies / Geometrical Sets (1):
+    Geometrical Set / HybridBody: 'Design Sequence.1' (Typ: HybridBody)
+  Parameters (25):
+    Param 1: '3D Shape00646019 A.1\PartBody\Automatic Surface.1\Activity' = true
+    Param 2: '3D Shape00646019 A.1\PartBody\Plane.1\Activity' = true
+    Param 3: '3D Shape00646019 A.1\PartBody\Sketch.1\Activity' = true
+    Param 4: '3D Shape00646019 A.1\PartBody\Sketch.1\AbsoluteAxis\Activity' = true
+    Param 5: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.5\Activity' = true
+    Param 6: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.5\Mode' = CstAttr_Mode_Constrained
+    Param 7: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.6\Activity' = true
+    Param 8: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.6\Mode' = CstAttr_Mode_Constrained
+    Param 9: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.7\Activity' = true
+    Param 10: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.7\Mode' = CstAttr_Mode_Constrained
+    Param 11: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.8\Activity' = true
+    Param 12: '3D Shape00646019 A.1\PartBody\Sketch.1\Parallelism.8\Mode' = CstAttr_Mode_Constrained
+    Param 13: '3D Shape00646019 A.1\PartBody\Plane.2\Activity' = true
+    Param 14: '3D Shape00646019 A.1\PartBody\Sketch.2\Activity' = true
+    Param 15: '3D Shape00646019 A.1\PartBody\Sketch.2\AbsoluteAxis\Activity' = true
+    Param 16: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.1\Activity' = true
+    Param 17: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.1\Mode' = CstAttr_Mode_Constrained
+    Param 18: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.2\Activity' = true
+    Param 19: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.2\Mode' = CstAttr_Mode_Constrained
+    Param 20: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.3\Activity' = true
+    Param 21: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.3\Mode' = CstAttr_Mode_Constrained
+    Param 22: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.4\Activity' = true
+    Param 23: '3D Shape00646019 A.1\PartBody\Sketch.2\Parallelism.4\Mode' = CstAttr_Mode_Constrained
+    Param 24: '3D Shape00646019 A.1\PartBody\Automatic Surface.3\Activity' = true
+    Param 25: '3D Shape00646019 A.1\PartBody\Automatic Surface.4\Activity' = true
+  Relations (0):
